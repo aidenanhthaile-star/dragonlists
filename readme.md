@@ -12,12 +12,12 @@ Dragon's Lists combines and curates over **402,000 rules** from trusted upstream
 
 ## 📥 Subscribe
 ### One-Click Subscribe (uBlock Origin & AdGuard)
-👉 **[Click here to subscribe to Dragon's Lists](abp:subscribe?location=https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_REPO/main/YOUR_FILENAME.txt&title=Dragon's%20Lists)**
+👉 **[Click here to subscribe to Dragon's Lists](abp:subscribe?location=https://raw.githubusercontent.com/aidenanhthaile-star/dragonlists/main/easylist.txt&title=Dragon's%20Lists)**
 
 ### Manual Subscription URL
 Copy and paste this raw URL into your ad blocker's **Custom / Import** filter list settings:
 ```text
-https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_REPO/main/YOUR_FILENAME.txt
+https://raw.githubusercontent.com/aidenanhthaile-star/dragonlists/main/easylist.txt
 ```
 
 ## ⚙️ Compatibility
@@ -37,11 +37,11 @@ Found a website that broke, an ad that slipped through, or a prank/scam site tha
 
 ### 1. Choose What Happened
 * 💔 **Broken Website (False Positive):** A page won't load, a video won't play, or a login button is missing.  
-  👉 **[Report a Broken Site](https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO/issues/new?title=%5BBroken+Site%5D+)**
+  👉 **[Report a Broken Site](https://github.com/aidenanhthaile-star/dragonlists/issues/new?title=%5BBroken+Site%5D+)**
 * 📢 **Missed Ad, Tracker, or Annoyance:** You still see ads, pop-ups, or trackers on a page.  
-  👉 **[Report a Missed Ad](https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO/issues/new?title=%5BMissed+Ad%5D+)**
+  👉 **[Report a Missed Ad](https://github.com/aidenanhthaile-star/dragonlists/issues/new?title=%5BMissed+Ad%5D+)**
 * 🚫 **New Scam, Cryptominer, or Prank Site:** Submit a harmful domain to be added to Dragon's Lists.  
-  👉 **[Submit a Bad Domain](https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO/issues/new?title=%5BBlock+Request%5D+)**
+  👉 **[Submit a Bad Domain](https://github.com/aidenanhthaile-star/dragonlists/issues/new?title=%5BBlock+Request%5D+)**
 
 ### 2. What to Include in Your Report
 To help me fix it quickly, please share:
