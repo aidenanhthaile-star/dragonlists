@@ -3,7 +3,7 @@
 ! Description: One of lilasiandude's blocklists built on AdGuard Base, EasyList, EasyPrivacy, HaGeZi TIF Mini, and NoCoin
 ! Version: 2026.12.24.1
 ! Expires: 2 days (update frequency)
-! Homepage: https://raw.githubusercontent.com/aidenanhthaile-star/dragonlists/refs/heads/main/easylist.txt
+! Homepage: https://github.com/aidenanhthaile-star/dragonlists
 ! License: https://creativecommons.org
 !
 !-------------- Credits --------------!
